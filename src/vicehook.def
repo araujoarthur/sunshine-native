@@ -1,0 +1,16 @@
+LIBRARY ViceHook.dll
+EXPORTS
+    phoneAppAdd
+    phoneAppRemove
+    phoneFocusedApp
+    phoneScreenOpen
+    phoneScreenShow
+    eventSubscribe
+    eventUnsubscribe
+    layerBegin
+    layerEnd
+    layerFree
+    drawRect
+    drawText
+    keyIsDown
+    holdGamePad

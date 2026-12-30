@@ -1,0 +1,8 @@
+/out/
+/dist/
+/local/
+__pycache__/
+*.o
+*.dll
+*.asi
+*.exe

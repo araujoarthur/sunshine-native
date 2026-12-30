@@ -12,7 +12,7 @@ reply before enabling actions. Other versions are unsupported.
 - A build of [VIModLoader](https://github.com/flashierpeak/VIModLoader) with
   the GameUI and VISE money changes on the companion `compat/real-garages-vi`
   branch. Stock beta 0.35 lacks these changes. The plugin ZIP does not
-  contain a replacement loader.
+  contain a replacement loader. (I didn't send a PR yet)
 
 ## Install for a console test
 
